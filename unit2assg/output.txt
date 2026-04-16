@@ -1,0 +1,100 @@
+=====================================================
+Task 1: Dynamic Array Simulation Test Cases
+=====================================================
+Initial Array: [], Size: 0, Capacity: 4
+
+Appending 12 items...
+Appended 1: Array: [1], Size: 1, Capacity: 4
+Appended 2: Array: [1, 2], Size: 2, Capacity: 4
+Appended 3: Array: [1, 2, 3], Size: 3, Capacity: 4
+Appended 4: Array: [1, 2, 3, 4], Size: 4, Capacity: 4
+--- Resizing from 4 to 8 ---
+Appended 5: Array: [1, 2, 3, 4, 5], Size: 5, Capacity: 8
+Appended 6: Array: [1, 2, 3, 4, 5, 6], Size: 6, Capacity: 8
+Appended 7: Array: [1, 2, 3, 4, 5, 6, 7], Size: 7, Capacity: 8
+Appended 8: Array: [1, 2, 3, 4, 5, 6, 7, 8], Size: 8, Capacity: 8
+--- Resizing from 8 to 16 ---
+Appended 9: Array: [1, 2, 3, 4, 5, 6, 7, 8, 9], Size: 9, Capacity: 16
+Appended 10: Array: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], Size: 10, Capacity: 16
+Appended 11: Array: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], Size: 11, Capacity: 16
+Appended 12: Array: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], Size: 12, Capacity: 16
+
+Popping 3 items...
+Popped 12: Array: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], Size: 11, Capacity: 16
+Popped 11: Array: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], Size: 10, Capacity: 16
+Popped 10: Array: [1, 2, 3, 4, 5, 6, 7, 8, 9], Size: 9, Capacity: 16
+
+
+=====================================================
+Task 2: Linked List Operations Test Cases
+=====================================================
+
+--- (A) Singly Linked List ---
+Initial list:
+Empty List
+
+Inserting 3 at beginning:
+30 -> 20 -> 10 -> None
+
+Inserting 3 at end:
+30 -> 20 -> 10 -> 40 -> 50 -> 60 -> None
+
+Deleting by value (20):
+30 -> 10 -> 40 -> 50 -> 60 -> None
+
+Deleting head (30):
+10 -> 40 -> 50 -> 60 -> None
+
+Deleting tail (60):
+10 -> 40 -> 50 -> None
+
+Deleting non-existent value (99):
+Value 99 not found in the list.
+10 -> 40 -> 50 -> None
+
+--- (B) Doubly Linked List ---
+Initial list: 10 <-> 20 <-> 30 <-> 40
+
+Inserting 25 after 20:
+List: 10 <-> 20 <-> 25 <-> 30 <-> 40
+
+Deleting at position 1 (0-based):
+List: 10 <-> 25 <-> 30 <-> 40
+
+Deleting at last position (3):
+List: 10 <-> 25 <-> 30
+Head: 10, Tail: 30
+
+
+=====================================================
+Task 3: Stack & Queue Test Cases
+=====================================================
+
+--- (A) Stack ---
+Pushed 1, 2, 3
+Peek: 3
+Popped: 3
+Popped: 2
+Peek after pops: 1
+Pushed 4
+Final Peek: 4
+
+--- (B) Queue ---
+Enqueued 10, 20, 30
+Front: 10
+Dequeued: 10
+Dequeued: 20
+Front after dequeues: 30
+Enqueued 40
+Final Front: 30
+
+
+=====================================================
+Task 4: Balanced Parentheses Checker Test Cases
+=====================================================
+Expression: "([])" -> Balanced: True
+Expression: "([)]" -> Balanced: False
+Expression: "(((" -> Balanced: False
+Expression: "" -> Balanced: True
+Expression: "{[()]}" -> Balanced: True
+Expression: "())" -> Balanced: False
